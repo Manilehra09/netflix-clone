@@ -20,7 +20,7 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/kaybee-singh/netflix-clone/'
+                git branch: 'main', url: 'https://github.com/Manilehra09/netflix-clone'
             }
         }
 
